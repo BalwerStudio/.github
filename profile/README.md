@@ -8,7 +8,6 @@
 
 Web Development • Mobile Apps • SaaS • UI/UX • Branding • SEO
 
-**DESIGN • DEVELOP • GROW**
 
 </div>
 
